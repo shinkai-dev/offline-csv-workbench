@@ -1,0 +1,7 @@
+id,category,score,date_text,label
+001,A,10,2026-12-06,apple
+002,B,-3.5,2026/01/02,Banana
+003,A,,2025-12-31,
+004,C,1e3,2026-02-28,apricot
+005,B,2,2026-02-28,banana
+006,A,10,2026-12-06,Apple
